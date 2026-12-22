@@ -1,0 +1,12 @@
+{
+  "Version": "1.0",
+  "IncludeWorkflows": [
+    "Main.xaml",
+    "workflows/LoadConfig.xaml",
+    "workflows/GetSecureCredentials.xaml",
+    "workflows/BuildAndSendEmail.xaml"
+  ],
+  "EntryWorkflows": [
+    "Main.xaml"
+  ]
+}
